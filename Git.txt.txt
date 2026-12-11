@@ -4,6 +4,7 @@ public class Demo {
         System.out.println("Hello World");
         System.out.println("this is my commi");
         System.out.println("this is my remote commit");
+        System.out.println("This is my teammate's commit.");
     }
 }
 
